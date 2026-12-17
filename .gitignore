@@ -1,0 +1,11 @@
+tools/
+transcripts.tar.gz
+*.jsonl
+grade-*.json
+grade-*.err
+kit-check.json
+kit-check.err
+submit.json
+submit.err
+prompt-bos.md
+submission_receipt.md
